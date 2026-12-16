@@ -8,6 +8,35 @@ OpenNeuro (accession `ds00XXXX`, placeholder until release). It uses the **origi
 (`code/`, the authors' repository at commit a424d28) and the original SPM12 / ccnl-fmri pipeline. The
 code changes are minimal, and every one is listed in [PATCHES.md](PATCHES.md).
 
+## Docker Hub image (this `docker` branch)
+
+The container is published on Docker Hub. It is the same image as `code/containers/uep-repro_29a135c.*` in the OpenNeuro dataset.
+
+| | |
+|---|---|
+| image | [`docker.io/tomovm/uep-repro`](https://hub.docker.com/r/tomovm/uep-repro) |
+| tags | [`29a135c`](https://hub.docker.com/r/tomovm/uep-repro/tags?name=29a135c) (built from commit 29a135c), `latest` |
+| digest | `sha256:3d17c440913d13bb81c4812fda89e66868953cdc5dda4700c0756ba993e60b16` |
+| pin | `docker.io/tomovm/uep-repro@sha256:3d17c440913d13bb81c4812fda89e66868953cdc5dda4700c0756ba993e60b16` |
+
+The image contains the MathWorks MATLAB Runtime, which has its own licence (see [Licensing](#licensing)). It starts only if **you** accept that licence with `AGREE_TO_MATLAB_RUNTIME_LICENSE=yes`.
+```bash
+docker pull docker.io/tomovm/uep-repro:29a135c                       # or pin: docker pull docker.io/tomovm/uep-repro@sha256:3d17c440913d13bb81c4812fda89e66868953cdc5dda4700c0756ba993e60b16
+mkdir -p out
+# figures from the cached artifacts baked into the image (minutes)
+docker run --rm -e AGREE_TO_MATLAB_RUNTIME_LICENSE=yes -v $PWD/out:/data/derivatives docker.io/tomovm/uep-repro:29a135c all_figures
+docker run --rm -e AGREE_TO_MATLAB_RUNTIME_LICENSE=yes -v $PWD/out:/data/derivatives docker.io/tomovm/uep-repro:29a135c check
+# with the OpenNeuro dataset (raw BIDS at its root; optional tier B copied into out/ first)
+cp -r /path/to/ds00XXXX/derivatives/uep-repro/glmOutput /path/to/ds00XXXX/derivatives/uep-repro/work out/   # optional
+docker run --rm -e AGREE_TO_MATLAB_RUNTIME_LICENSE=yes -e NCPU=4 -v /path/to/ds00XXXX:/data/bids:ro -v $PWD/out:/data/derivatives \
+    docker.io/tomovm/uep-repro:29a135c preprocess 1
+# Apptainer / Singularity
+apptainer pull uep-repro_29a135c.sif docker://docker.io/tomovm/uep-repro:29a135c
+apptainer run --env AGREE_TO_MATLAB_RUNTIME_LICENSE=yes --bind /path/to/ds00XXXX:/data/bids:ro,$PWD/out:/data/derivatives \
+    uep-repro_29a135c.sif all_figures
+```
+The available stages are listed below (Stages). Container arguments are plain words, for example `glm 45 1`. The primary, self-contained route is still the OpenNeuro dataset, described in the next section.
+
 ## How to reproduce
 
 ### Primary path: the OpenNeuro dataset (self-contained)

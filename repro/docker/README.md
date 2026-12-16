@@ -1,5 +1,17 @@
 # Container
 
+## Published image
+- **Docker Hub:** [`docker.io/tomovm/uep-repro`](https://hub.docker.com/r/tomovm/uep-repro), tags `29a135c` and `latest`.
+- **Digest:** `sha256:3d17c440913d13bb81c4812fda89e66868953cdc5dda4700c0756ba993e60b16`.
+- **Same image in the OpenNeuro dataset:** `code/containers/uep-repro_29a135c.tar` (docker-archive, sha256 `0b0beb4b4786794db957b3d756debe50a1090fe31c3d5f8237797ec315adbf2b`) and `.sif` (sha256 `18cf6def597dca23157aaba269192aaf8a749ecb57c09523b9898c8729c0e985`).
+
+```bash
+docker pull docker.io/tomovm/uep-repro@sha256:3d17c440913d13bb81c4812fda89e66868953cdc5dda4700c0756ba993e60b16
+docker run --rm -e AGREE_TO_MATLAB_RUNTIME_LICENSE=yes -v $PWD/out:/data/derivatives docker.io/tomovm/uep-repro:29a135c all_figures
+apptainer pull uep-repro_29a135c.sif docker://docker.io/tomovm/uep-repro:29a135c
+apptainer run --env AGREE_TO_MATLAB_RUNTIME_LICENSE=yes --bind $PWD/out:/data/derivatives uep-repro_29a135c.sif check
+```
+
 The image is the compiled `repro.m` (MATLAB Compiler R2024b) on top of the free MathWorks runtime image
 `containers.mathworks.com/matlab-runtime:r2024b` (MathWorks registry; the SPEC's `containers/matlab-runtime` is not a Docker Hub repo). No MATLAB licence is needed to run it.
 
