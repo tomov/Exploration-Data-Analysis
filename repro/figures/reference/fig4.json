@@ -1,0 +1,19 @@
+{
+  "figure": "fig4",
+  "implementation": "fig_neural_TU",
+  "description": "Fig 4: GLM 1 TU map + DLPFC ROI betas",
+  "created": "2026-12-15T05:50:38",
+  "runtime_s": 10.035292,
+  "data_csv_provenance": "source=auto\nbids_subjects=[1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31]\nrepo_subjects=[]\ncreated=14-Dec-2026 23:14:25\n",
+  "numbers": {
+    "t_RU": 0.715480113200619,
+    "t_RU_df": 30,
+    "t_RU_p": 0.4798443810559565,
+    "t_TU": 3.3895969623839979,
+    "t_TU_df": 30,
+    "t_TU_p": 0.0019769456129121255,
+    "t_TU_vs_RU": 1.7450400758922409,
+    "t_TU_vs_RU_df": 30,
+    "t_TU_vs_RU_p": 0.0912151818173645
+  }
+}

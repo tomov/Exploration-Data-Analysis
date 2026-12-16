@@ -1,0 +1,27 @@
+{
+  "figure": "fig2text",
+  "implementation": "fig2_text_stats",
+  "description": "Fig 2 text F tests, from the authors' 2018 z-scored fit (see README)",
+  "created": "2026-12-14T21:45:38",
+  "runtime_s": 2.867407,
+  "data_csv_provenance": "source=auto\nbids_subjects=[1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18]\nrepo_subjects=[19 20 21 22 23 24 25 26 27 28 29 30 31]\ncreated=14-Dec-2026 21:20:52\n",
+  "numbers": {
+    "F_df2": 9711,
+    "F_int_RR_vs_0": 6.87675466039448,
+    "F_int_RR_vs_SS": 4.1142045075359164,
+    "F_int_RS_vs_0": 10.769477988175812,
+    "F_int_RS_vs_SR": 20.976430764727247,
+    "F_int_SR_vs_0": 17.872199702343138,
+    "F_int_SS_vs_0": 0.067094467008543462,
+    "F_slope_RR_vs_SS": 3.3706437337066868,
+    "F_slope_RS_vs_SR": 0.058552140520029224,
+    "p_int_RR_vs_0": 0.0087460293151825422,
+    "p_int_RR_vs_SS": 0.042551757430531155,
+    "p_int_RS_vs_0": 0.0010355182793873763,
+    "p_int_RS_vs_SR": 4.7075664379660018E-6,
+    "p_int_SR_vs_0": 2.38410280957642E-5,
+    "p_int_SS_vs_0": 0.79562067249156454,
+    "p_slope_RR_vs_SS": 0.066398374146113243,
+    "p_slope_RS_vs_SR": 0.80880426019272067
+  }
+}

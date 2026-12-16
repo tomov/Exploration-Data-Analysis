@@ -1,0 +1,9 @@
+{
+  "figure": "S2",
+  "implementation": "fig:psycho",
+  "description": "Supp Fig 2: psychometric curves + condition probit (human, model)",
+  "created": "2026-12-14T21:49:38",
+  "runtime_s": 16.315349,
+  "data_csv_provenance": "source=auto\nbids_subjects=[1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18]\nrepo_subjects=[19 20 21 22 23 24 25 26 27 28 29 30 31]\ncreated=14-Dec-2026 21:20:52\n",
+  "numbers": {}
+}

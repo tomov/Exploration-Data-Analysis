@@ -1,0 +1,59 @@
+figure	key	expected	reproduced	tol	status	note
+fig2	F_int_RS_vs_SR	21	21.402456440716	0.15	KNOWN	KNOWN: paper text comes from the 2018 z-scored fit (see fig2text); the code (published plot) gives a different intercept fit. F(1,9711); p=0.000005
+fig2	F_int_RS_vs_0	10.8	15.874220139185	0.15	KNOWN	KNOWN: paper text comes from the 2018 z-scored fit (see fig2text); the code (published plot) gives a different intercept fit. p=0.001
+fig2	F_int_SR_vs_0	17.9	13.7174450004026	0.15	KNOWN	KNOWN: paper text comes from the 2018 z-scored fit (see fig2text); the code (published plot) gives a different intercept fit. p=0.00002
+fig2	F_int_RR_vs_SS	4.1	4.51112266872332	0.15	KNOWN	KNOWN: paper text comes from the 2018 z-scored fit (see fig2text); the code (published plot) gives a different intercept fit. p=0.04
+fig2	F_slope_RR_vs_SS	3.4	3.37064381943892	0.15	PASS	p=0.07
+fig2	F_slope_RS_vs_SR	0.06	0.0585521259544186	0.03	PASS	p=0.8
+fig2	F_df2	9711	9711	0	PASS	9719 non-timeout trials - 8 coefficients
+fig2	p_int_RS_vs_SR	5e-06	3.77111484300499e-06	3e-06	PASS	KNOWN: paper text comes from the 2018 z-scored fit (see fig2text); the code (published plot) gives a different intercept fit.
+fig2	p_int_RR_vs_SS	0.04	0.0337003339137428	0.01	PASS	KNOWN: paper text comes from the 2018 z-scored fit (see fig2text); the code (published plot) gives a different intercept fit.
+fig2	p_slope_RR_vs_SS	0.07	0.0663983706922182	0.01	PASS	
+fig2	w1	0.166	0.166317409530458	0.0015	PASS	hybrid fixed effect of V (cached results_glme_fig3_nozscore.mat)
+fig2	w1_se	0.016	0.0160785094688547	0.0015	PASS	
+fig2	w1_t	10.34	10.3440813249902	0.02	PASS	t(9716)
+fig2	w2	0.175	0.17473244816989	0.0015	PASS	RU
+fig2	w2_se	0.021	0.0213924302598665	0.0015	PASS	
+fig2	w2_t	8.17	8.16795689163462	0.02	PASS	
+fig2	w3	0.005	0.00452168282333957	0.0015	PASS	V/TU
+fig2	w3_se	0.001	0.00101224855343862	0.0015	PASS	
+fig2	w3_t	4.47	4.46696891586495	0.02	PASS	
+fig2	w1_df	9716	9716	0	PASS	
+pxp	pxp_hybrid	1	0.999997998419757	0.01	PASS	protected exceedance probability (text: '=1')
+S3	F	291.58	291.577870698089	0.02	PASS	F(3,1236); exact only with the cached simulate.mat (simulation is unseeded)
+S3	df1	3	3	0	PASS	
+S3	df2	1236	1236	0	PASS	
+S5	r_w2	0.47	0.466546711027913	0.005	PASS	r(29), p=0.008
+S5	p_w2	0.008	0.00815292068314978	0.0015	PASS	
+S5	r_w3	0.53	0.534722846058791	0.005	PASS	r(29), p=0.002
+S5	p_w3	0.002	0.0019413288271804	0.0015	PASS	
+S5	df	29	29	0	PASS	
+fig3	t_RU	3.24	3.24177932589792	0.6	PASS	RLPFC [36 56 -8] |RU| beta, t(30), p=0.003 (neural: re-preprocessed from BIDS, wide tolerance)
+fig3	t_RU_df	30	30	0	PASS	all 31 subjects
+fig3	t_TU	-0.55	-0.505050609850912	0.6	PASS	p=0.58
+fig3	t_RU_vs_TU	2.96	2.90609398814238	0.6	PASS	paired, p=0.006
+fig4	t_TU	3.36	3.389596962384	0.6	PASS	DLPFC [38 30 34], p=0.002
+fig4	t_TU_df	30	30	0	PASS	all 31 subjects
+fig4	t_RU	0.71	0.715480113200619	0.6	PASS	p=0.48
+fig4	t_TU_vs_RU	1.74	1.74504007589224	0.6	PASS	paired, p=0.09
+tab1	BIC_baseline	6410	6410.00270891593	2	PASS	bad runs excluded (behavioral only: should match closely)
+tab1	AIC_baseline	6352.75	6352.7480360803	2	PASS	
+tab1	BIC_RLPFC_RU	6406.54	6406.90400372814	6	PASS	
+tab1	BIC_RLPFC_TU	6421.57	6428.04622239917	6	DIFF	
+tab1	BIC_DLPFC_RU	6418.85	6418.37264199579	6	PASS	
+tab1	BIC_DLPFC_TU	6358.53	6427.17531573602	15	DIFF	
+tab1	BIC_both	6359.03	6424.07232224292	15	DIFF	
+tab1	BIC_DV	6407.84	6395.47123029953	6	DIFF	code uses ROI #1 of the GLM-29 cluster list (Cerebelum_6_L), see README
+fig5	r_bic_perf	-0.44	-0.494884780349888	0.15	PASS	r(29), p=0.01 (job log: -0.4388)
+fig5	r_bic_loglik	-0.37	-0.402558831650696	0.15	PASS	r(29), p=0.04 (job log: -0.3659)
+fig5	peak_DV_x	-38	-38	4	PASS	peak MNI of the negative |DV| cluster
+fig5	peak_DV_y	-8	-8	4	PASS	
+fig5	peak_DV_z	62	62	4	PASS	
+resid	t	2.06	2.14677550023325	0.6	PASS	t(30), p=0.05 (job log: 2.0617, p=0.048)
+fig2text	F_int_RS_vs_SR	21	20.9764307647272	0.05	PASS	authors' results_glme_fig4.mat (z-scored V, 2018)
+fig2text	F_int_RS_vs_0	10.8	10.7694779881758	0.05	PASS	authors' results_glme_fig4.mat (z-scored V, 2018)
+fig2text	F_int_SR_vs_0	17.9	17.8721997023431	0.05	PASS	authors' results_glme_fig4.mat (z-scored V, 2018)
+fig2text	F_int_RR_vs_SS	4.1	4.11420450753592	0.05	PASS	authors' results_glme_fig4.mat (z-scored V, 2018)
+fig2text	F_slope_RR_vs_SS	3.4	3.37064373370669	0.05	PASS	authors' results_glme_fig4.mat (z-scored V, 2018)
+fig2text	F_slope_RS_vs_SR	0.06	0.0585521405200292	0.005	PASS	authors' results_glme_fig4.mat (z-scored V, 2018)
+fig2text	F_df2	9711	9711	0	PASS	authors' results_glme_fig4.mat (z-scored V, 2018)

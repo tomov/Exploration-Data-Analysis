@@ -1,0 +1,17 @@
+{
+  "figure": "S5",
+  "implementation": "fig:perf",
+  "description": "Supp Fig 5: w vs performance",
+  "created": "2026-12-14T21:47:19",
+  "runtime_s": 9.629109,
+  "data_csv_provenance": "source=auto\nbids_subjects=[1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18]\nrepo_subjects=[19 20 21 22 23 24 25 26 27 28 29 30 31]\ncreated=14-Dec-2026 21:20:52\n",
+  "numbers": {
+    "df": 29,
+    "p_w1": 6.82720780879657E-5,
+    "p_w2": 0.0081529206831497825,
+    "p_w3": 0.0019413288271804042,
+    "r_w1": 0.6530228703698735,
+    "r_w2": 0.4665467110279134,
+    "r_w3": 0.53472284605879139
+  }
+}

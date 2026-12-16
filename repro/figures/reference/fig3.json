@@ -1,0 +1,19 @@
+{
+  "figure": "fig3",
+  "implementation": "fig_neural_RU",
+  "description": "Fig 3: GLM 1 |RU| map + RLPFC ROI betas",
+  "created": "2026-12-15T05:50:11",
+  "runtime_s": 13.3582,
+  "data_csv_provenance": "source=auto\nbids_subjects=[1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31]\nrepo_subjects=[]\ncreated=14-Dec-2026 23:14:25\n",
+  "numbers": {
+    "t_RU": 3.2417793258979244,
+    "t_RU_df": 30,
+    "t_RU_p": 0.0029072840603187591,
+    "t_RU_vs_TU": 2.9060939881423753,
+    "t_RU_vs_TU_df": 30,
+    "t_RU_vs_TU_p": 0.0068160089236005894,
+    "t_TU": -0.5050506098509121,
+    "t_TU_df": 30,
+    "t_TU_p": 0.61721356499336566
+  }
+}

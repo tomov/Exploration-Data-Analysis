@@ -1,0 +1,50 @@
+file	bytes	sha256	produced_by	used_by
+behavior/recovery_gen_mvnrnd.mat	1200485	bafde3ba08b544ab9d4a701e03dc751a42ae4bd164bbdb7087fdc847a5e65bec	authors (recovery_gen.m)	S6
+behavior/results_glme_fig3_nozscore.mat	3464962	99ef46c3b5e074d0ea0157c6b80402fb55269c5170947893f64819eeb2e4e95b	authors (model_comparison.m @9b783af); canonical, see README	every GLM regressor (get_latents), fig2, tabS1, S1, S2, S3, S4, S5, tab1
+behavior/results_glme_fig3_nozscore_TrustRegion2D_fixed.mat	5087858	137bc1c3a530aaf2d5ce5b524016af7295074abb9451648b973fe387cc764a39	repro('figure','pxp') (model_comparison_fixed.m)	pxp
+behavior/results_glme_fig4_nozscore.mat	1049007	84aa0311500516cd940b47801435032789c9705d007ea3f329e59809e208fb9c	repro('figure','fig2') (fitglme, R2024b)	fig2, S2
+behavior/results_glme_fig4_zscored_2018.mat	964487	2ed01da256f327e08e7f4f7dccc0f2e708ca6a73332455012db589d8f1fd8d65	authors (results_glme_fig4.mat, 2018, z-scored V)	fig2text
+behavior/results_glme_learning_nozscore.mat	1054118	098470b71bb9148060618690b93fb425bf79f451d8863a41c6c6b657d1c0c88e	repro('figure','S2') (fitglme on model choices, rng default)	S2
+behavior/simulate.mat	3806970	9e1f910050df85eda4982314d5a58ac777cd071b43945f25010c6bb31ecc5b36	authors (simulate.m)	S3
+behavior/simulate_more.mat	3816545	7b68cc15aa93a73161fcf80569f644deb9315cd76107d799924d7e3117fa146f	authors / repro('behavior','simulate_more')	S4
+behavior/simulate_more_nws=16_niters=10.mat	7523092	a13ce319b129cd7feb9ef32844ea25cf2f2d6efd2d248af2f5ac9ae4c91de54b	authors / repro('behavior','simulate_more')	S4
+neural/cross_subj_lik_bic_roiglm29_DV_glm29_sphere_standardize=0_corr=0_extent=100_contra=0.mat	8035556	fc1c07c2b10fc15a8f061b0239b532f5dc8685ef5421196d85a40dc7af9171ac	repro('neural','bic')	fig5
+neural/cross_subj_lik_bic_roiglm29_DV_glm29_sphere_standardize=0_corr=0_extent=100.mat	8035556	fc1c07c2b10fc15a8f061b0239b532f5dc8685ef5421196d85a40dc7af9171ac	repro('neural','bic')	fig5
+neural/cross_subj_perf_bic_roiglm29_DV_glm29_sphere_standardize=0_corr=0_extent=100_contra=0.mat	1598424	064eeec44cd06268dda9bfa040dd2e7bb7896f9a312d562e41c76ebe789541cc	repro('neural','bic')	fig5
+neural/cross_subj_perf_bic_roiglm29_DV_glm29_sphere_standardize=0_corr=0_extent=100.mat	1598424	064eeec44cd06268dda9bfa040dd2e7bb7896f9a312d562e41c76ebe789541cc	repro('neural','bic')	fig5
+neural/glm_bic_bms.mat	1958	06ecfd97ef5b9857f5adca518ef480bfa2a772c94ea7f780aab068e19972b992	repro('neural','glm2a_bms')	glm2a
+neural/glmOutput/model29/con1/mask.nii.gz	12340	c3f41e54696e0f3f9b1a02642822f54acf1f7dd2165737a7f45329631ec4c02e		
+neural/glmOutput/model29/con1/SPM.mat	430704	1d45c22e64f389d8875d66d0b235eb58698af3675edc472a4166a9a7c85b11cd		
+neural/glmOutput/model29/con1/spmT_0001.nii.gz	807436	900d5c85b1c6c1c9f4d99ed6f50ee38d9383cb4f5527d7cd6eeacb94374ca2df	repro('con',m)	fig3, fig4, fig5, S7, S9, tabS3-5
+neural/glmOutput/model29/contrasts.mat	359	96eaa5eab976ac62537144528d459073bce33532122f37cda6d3ad713302bbdb	repro('con',m)	fig3, fig4, fig5, S7, S9, tabS3-5
+neural/glmOutput/model45/con1/mask.nii.gz	12340	c3f41e54696e0f3f9b1a02642822f54acf1f7dd2165737a7f45329631ec4c02e		
+neural/glmOutput/model45/con1/SPM.mat	430712	3305f71ba4151224d6a1f28e51d0e72563e7d6806308a242caf46f9636209049		
+neural/glmOutput/model45/con1/spmT_0001.nii.gz	798939	934aca0a3aed2a7ca578c32b87be6a86a0050f7737f8e05c8beab305513589e2	repro('con',m)	fig3, fig4, fig5, S7, S9, tabS3-5
+neural/glmOutput/model45/con2/mask.nii.gz	12340	c3f41e54696e0f3f9b1a02642822f54acf1f7dd2165737a7f45329631ec4c02e		
+neural/glmOutput/model45/con2/SPM.mat	430720	e2bee799f43a0c34df0cad5e4a17849eeb9e7504c826ffb198555d746e56f66b		
+neural/glmOutput/model45/con2/spmT_0001.nii.gz	807596	54eca0ea5b706fbb11fadb106a8859029817056cd47b26ae01f4cae55627c852	repro('con',m)	fig3, fig4, fig5, S7, S9, tabS3-5
+neural/glmOutput/model45/contrasts.mat	411	ca9d83af0bbccdeb848bb9fde833d17d7f0b72b1efebbb16961e5986173bfc09	repro('con',m)	fig3, fig4, fig5, S7, S9, tabS3-5
+neural/glmOutput/model67/con1/mask.nii.gz	12340	c3f41e54696e0f3f9b1a02642822f54acf1f7dd2165737a7f45329631ec4c02e		
+neural/glmOutput/model67/con1/SPM.mat	430716	661c1296e65528b4f9e1e7629206832ac80d75cb50399accb66de132a15ab2ec		
+neural/glmOutput/model67/con1/spmT_0001.nii.gz	796651	f1f41d5bcb2ce75c2ffb3efd86c92a0e29ec205419a6fdf1766348f72c74caf3	repro('con',m)	fig3, fig4, fig5, S7, S9, tabS3-5
+neural/glmOutput/model67/contrasts.mat	357	58d48e5dda9b932a4bb9ff7a015438b8ed798bd175c58bc387b9f5987ca56bf6	repro('con',m)	fig3, fig4, fig5, S7, S9, tabS3-5
+neural/glmOutput/model68/con1/mask.nii.gz	12340	cf5b408105519034d69bebdb5b1ef2eba1333d2a5ccd9e624f8cefc6f9fefaba		
+neural/glmOutput/model68/con1/SPM.mat	430702	57696faeb9d6263b1d8fdad6dcbf2e4410123909090cb8db95cfc9dbc507a405		
+neural/glmOutput/model68/con1/spmT_0001.nii.gz	805838	c19d963e25b96875c930ce2bf1a41c15ef24edfd14c69e9470299259a09a6dd8	repro('con',m)	fig3, fig4, fig5, S7, S9, tabS3-5
+neural/glmOutput/model68/contrasts.mat	357	0298dc8c78dc84267d3bb165bc864920a0c272bdf808701396601c575b2cc1e7	repro('con',m)	fig3, fig4, fig5, S7, S9, tabS3-5
+neural/glmOutput/model69/con1/mask.nii.gz	12340	cf5b408105519034d69bebdb5b1ef2eba1333d2a5ccd9e624f8cefc6f9fefaba		
+neural/glmOutput/model69/con1/SPM.mat	430695	faab67a42ad0da0e89e5d783d6c047ce2de5324eb6a69fad916897ac5e10645a		
+neural/glmOutput/model69/con1/spmT_0001.nii.gz	799652	574ab15a4aa4dff313917d3459138a482d41ce85084fc6504f6cc079d99beadb	repro('con',m)	fig3, fig4, fig5, S7, S9, tabS3-5
+neural/glmOutput/model69/contrasts.mat	356	b38c462b482ef79e3d78fa7369fac4d260e8d687e2a19469b7bc12ca16b3fdca	repro('con',m)	fig3, fig4, fig5, S7, S9, tabS3-5
+neural/main_effect_roiglm-1_badre_glm45_RU_corr=0_extent=100_Num=1_s=10.0.mat	1658976	3957e2a5b66383f619fec45f016c717dfa24e7cd39d0e9b571ba6c354a83bae2	repro('neural','main_effect')	fig3, fig4
+neural/main_effect_roiglm-1_badre_glm45_TU_corr=0_extent=100_Num=1_s=10.0.mat	1658976	53c91205dbc90f906323a1c127edc11ee12b65200fe0f3a5d8fd00bde02eb4ea	repro('neural','main_effect')	fig3, fig4
+neural/main_effect_roiglm-1_dlpfc_glm45_RU_corr=0_extent=100_Num=1_s=10.0.mat	1607592	57fafe68d0ba77eaec8fd7881cc23a0d1bfad41b1193f89cb3d42a1beba29513	repro('neural','main_effect')	fig3, fig4
+neural/main_effect_roiglm-1_dlpfc_glm45_TU_corr=0_extent=100_Num=1_s=10.0.mat	1607592	cc3028b4ba638d6c7d76f8ebe572beffb9a7785a211a274c76db8417b3952ef3	repro('neural','main_effect')	fig3, fig4
+neural/univariate_decoder_both_badre_glm45_RUroi=1_TUroi=2_orth=0_lambda=1.000000_standardize=2_mixed=1_corr=0_extent=100_Num=1_intercept=1_flip=1.mat	4442908	f1908806ac66241f378e1f1c0f0f0256c085074e313c3ca3a0b41ec974a621ab	repro('neural','decoder',k)	tab1
+neural/univariate_decoder_refactored_roiglm-1_badre_glm45_RU_orth=0_lambda=1.000000_standardize=2_mixed=1_corr=0_extent=100_Num=1_intercept=1_flip=1_doCV=0_gn=0_s=10.0.mat	5740272	78a6155a68c297ecc6a33e3c471d0f9cc7350cf245567e1231394cab0d47ede4	repro('neural','decoder',k)	tab1
+neural/univariate_decoder_refactored_roiglm-1_badre_glm45_TU_orth=0_lambda=1.000000_standardize=2_mixed=1_corr=0_extent=100_Num=1_intercept=1_flip=1_doCV=0_gn=0_s=10.0.mat	5596227	d54bad0660704706746f2e513942274d989170ed7b8fc637d48353f343415aae	repro('neural','decoder',k)	tab1
+neural/univariate_decoder_refactored_roiglm-1_dlpfc_glm45_RU_orth=0_lambda=1.000000_standardize=2_mixed=1_corr=0_extent=100_Num=1_intercept=1_flip=1_doCV=0_gn=0_s=10.0.mat	5738104	e2fa0eb603f706b36b8fe3f36baf074be725c059154736734fd8fb79c4561dc0	repro('neural','decoder',k)	tab1
+neural/univariate_decoder_refactored_roiglm-1_dlpfc_glm45_TU_orth=0_lambda=1.000000_standardize=2_mixed=1_corr=0_extent=100_Num=1_intercept=1_flip=1_doCV=0_gn=0_s=10.0.mat	5600669	6d6a9d7f7b98532a4efde0db61d5311b9f956c0e172e476e85b35f2db90534a3	repro('neural','decoder',k)	tab1
+neural/univariate_decoder_refactored_roiglm29_DV_glm29_DV_orth=0_lambda=1.000000_standardize=2_mixed=1_corr=0_extent=100_Num=1_intercept=1_flip=1_doCV=0_gn=0_s=10.0.mat	5742927	c82e4f2935019a094a4129f5f5eff66f9d3d28341029bb7820c122a99ccd5dc6	repro('neural','decoder',k)	tab1
+neural/univariate_decoder_residuals2_roiglm29_DV_glm29_DV_orth=0_lambda=1.000000_standardize=2_mixed=1_corr=0_extent=100_Num=1_intercept=1_flip=1_doCV=0_gn=0_s=10.0.mat	6104	aefebbcfe73617c725ce20a8ff1c3417fc0a9f6dc306dffb9332c789eb979845	repro('neural','decoder',k)	tab1
+neural/vifs.mat	23292	f63006642f922d4d99a377505e0f04033ffb1a1354244113204c4875f1d51342	repro('neural','vifs')	S8

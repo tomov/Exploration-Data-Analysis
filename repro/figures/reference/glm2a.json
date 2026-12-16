@@ -1,0 +1,16 @@
+{
+  "figure": "glm2a",
+  "implementation": "fig_glm2a_bms",
+  "description": "SI: GLM 2 vs 2A (RT) Bayesian model comparison in left M1",
+  "created": "2026-12-15T05:24:43",
+  "runtime_s": 1.293649,
+  "data_csv_provenance": "source=auto\nbids_subjects=[1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31]\nrepo_subjects=[]\ncreated=14-Dec-2026 23:14:25\n",
+  "numbers": {
+    "pxp_roi1_glm29": 1.8877068928347472E-5,
+    "pxp_roi1_glm71": 0.96161241778218587,
+    "pxp_roi1_glm72": 0.038368705148885726,
+    "pxp_roi2_glm29": 0.025756061180942095,
+    "pxp_roi2_glm71": 0.82714242999064513,
+    "pxp_roi2_glm72": 0.1471015088284128
+  }
+}

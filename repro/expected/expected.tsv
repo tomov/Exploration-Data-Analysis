@@ -1,0 +1,59 @@
+figure	key	expected	tol	source	note
+fig2	F_int_RS_vs_SR	21.0	0.15	paper p.3-4	KNOWN: paper text comes from the 2018 z-scored fit (see fig2text); the code (published plot) gives a different intercept fit. F(1,9711); p=0.000005
+fig2	F_int_RS_vs_0	10.8	0.15	paper p.4	KNOWN: paper text comes from the 2018 z-scored fit (see fig2text); the code (published plot) gives a different intercept fit. p=0.001
+fig2	F_int_SR_vs_0	17.9	0.15	paper p.4	KNOWN: paper text comes from the 2018 z-scored fit (see fig2text); the code (published plot) gives a different intercept fit. p=0.00002
+fig2	F_int_RR_vs_SS	4.1	0.15	paper p.4	KNOWN: paper text comes from the 2018 z-scored fit (see fig2text); the code (published plot) gives a different intercept fit. p=0.04
+fig2	F_slope_RR_vs_SS	3.4	0.15	paper p.4	p=0.07
+fig2	F_slope_RS_vs_SR	0.06	0.03	paper p.4	p=0.8
+fig2	F_df2	9711	0	paper p.4	9719 non-timeout trials - 8 coefficients
+fig2	p_int_RS_vs_SR	0.000005	0.000003	paper p.4	KNOWN: paper text comes from the 2018 z-scored fit (see fig2text); the code (published plot) gives a different intercept fit. 
+fig2	p_int_RR_vs_SS	0.04	0.01	paper p.4	KNOWN: paper text comes from the 2018 z-scored fit (see fig2text); the code (published plot) gives a different intercept fit. 
+fig2	p_slope_RR_vs_SS	0.07	0.01	paper p.4	
+fig2	w1	0.166	0.0015	paper p.4	hybrid fixed effect of V (cached results_glme_fig3_nozscore.mat)
+fig2	w1_se	0.016	0.0015	paper p.4	
+fig2	w1_t	10.34	0.02	paper p.4	t(9716)
+fig2	w2	0.175	0.0015	paper p.4	RU
+fig2	w2_se	0.021	0.0015	paper p.4	
+fig2	w2_t	8.17	0.02	paper p.4	
+fig2	w3	0.005	0.0015	paper p.4	V/TU
+fig2	w3_se	0.001	0.0015	paper p.4	
+fig2	w3_t	4.47	0.02	paper p.4	
+fig2	w1_df	9716	0	paper p.4	
+pxp	pxp_hybrid	1	0.01	paper p.4	protected exceedance probability (text: '=1')
+S3	F	291.58	0.02	paper p.4	F(3,1236); exact only with the cached simulate.mat (simulation is unseeded)
+S3	df1	3	0	paper p.4	
+S3	df2	1236	0	paper p.4	
+S5	r_w2	0.47	0.005	paper p.4	r(29), p=0.008
+S5	p_w2	0.008	0.0015	paper p.4	
+S5	r_w3	0.53	0.005	paper p.4	r(29), p=0.002
+S5	p_w3	0.002	0.0015	paper p.4	
+S5	df	29	0	paper p.4	
+fig3	t_RU	3.24	0.6	paper p.5	RLPFC [36 56 -8] |RU| beta, t(30), p=0.003 (neural: re-preprocessed from BIDS, wide tolerance)
+fig3	t_RU_df	30	0	paper p.5	all 31 subjects
+fig3	t_TU	-0.55	0.6	paper p.5	p=0.58
+fig3	t_RU_vs_TU	2.96	0.6	paper p.5	paired, p=0.006
+fig4	t_TU	3.36	0.6	paper p.5	DLPFC [38 30 34], p=0.002
+fig4	t_TU_df	30	0	paper p.5	all 31 subjects
+fig4	t_RU	0.71	0.6	paper p.5	p=0.48
+fig4	t_TU_vs_RU	1.74	0.6	paper p.5	paired, p=0.09
+tab1	BIC_baseline	6410.00	2	paper Table 1	bad runs excluded (behavioral only: should match closely)
+tab1	AIC_baseline	6352.75	2	paper Table 1	
+tab1	BIC_RLPFC_RU	6406.54	6	paper Table 1	
+tab1	BIC_RLPFC_TU	6421.57	6	paper Table 1	
+tab1	BIC_DLPFC_RU	6418.85	6	paper Table 1	
+tab1	BIC_DLPFC_TU	6358.53	15	paper Table 1	
+tab1	BIC_both	6359.03	15	paper Table 1	
+tab1	BIC_DV	6407.84	6	paper Table 1	code uses ROI #1 of the GLM-29 cluster list (Cerebelum_6_L), see README
+fig5	r_bic_perf	-0.44	0.15	paper p.5	r(29), p=0.01 (job log: -0.4388)
+fig5	r_bic_loglik	-0.37	0.15	paper p.5	r(29), p=0.04 (job log: -0.3659)
+fig5	peak_DV_x	-38	4	paper p.5	peak MNI of the negative |DV| cluster
+fig5	peak_DV_y	-8	4	paper p.5	
+fig5	peak_DV_z	62	4	paper p.5	
+resid	t	2.06	0.6	paper p.6	t(30), p=0.05 (job log: 2.0617, p=0.048)
+fig2text	F_int_RS_vs_SR	21.0	0.05	paper p.4	authors' results_glme_fig4.mat (z-scored V, 2018)
+fig2text	F_int_RS_vs_0	10.8	0.05	paper p.4	authors' results_glme_fig4.mat (z-scored V, 2018)
+fig2text	F_int_SR_vs_0	17.9	0.05	paper p.4	authors' results_glme_fig4.mat (z-scored V, 2018)
+fig2text	F_int_RR_vs_SS	4.1	0.05	paper p.4	authors' results_glme_fig4.mat (z-scored V, 2018)
+fig2text	F_slope_RR_vs_SS	3.4	0.05	paper p.4	authors' results_glme_fig4.mat (z-scored V, 2018)
+fig2text	F_slope_RS_vs_SR	0.06	0.005	paper p.4	authors' results_glme_fig4.mat (z-scored V, 2018)
+fig2text	F_df2	9711	0	paper p.4	authors' results_glme_fig4.mat (z-scored V, 2018)

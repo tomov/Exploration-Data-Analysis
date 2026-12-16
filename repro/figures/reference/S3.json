@@ -1,0 +1,22 @@
+{
+  "figure": "S3",
+  "implementation": "fig:simulate",
+  "description": "Supp Fig 3: generative performance of the 4 models",
+  "created": "2026-12-14T21:47:52",
+  "runtime_s": 9.624991,
+  "data_csv_provenance": "source=auto\nbids_subjects=[1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18]\nrepo_subjects=[19 20 21 22 23 24 25 26 27 28 29 30 31]\ncreated=14-Dec-2026 21:20:52\n",
+  "numbers": {
+    "F": 291.5778706980895,
+    "df1": 3,
+    "df2": 1236,
+    "mean_perf_1": 0.741391189013073,
+    "mean_perf_2": 0.75251605320013981,
+    "mean_perf_3": 0.77253947171595549,
+    "mean_perf_4": 0.804821300059248,
+    "p": 4.2168323755108779E-143,
+    "p_pair_1": 8.2880331467123876E-6,
+    "p_pair_2": 0,
+    "p_pair_3": 0,
+    "p_pair_4": 0
+  }
+}

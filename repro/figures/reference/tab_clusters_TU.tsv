@@ -1,0 +1,20 @@
+sign	region	BA	extent	t	x	y	z
+Positive	Inferior parietal gyrus, excluding supramarginal and angular gyri (L)	40	25827	9.680	-42	-40	52
+	Angular gyrus (R)	7	25827	9.403	30	-60	40
+	Inferior parietal gyrus, excluding supramarginal and angular gyri (R)	40	25827	9.342	38	-42	44
+	IFG pars opercularis (L)	44	1544	7.662	-42	4	28
+	Middle frontal gyrus (L)	46	1544	5.177	-42	36	34
+	Middle frontal gyrus (L)	46	1544	4.467	-42	48	14
+	Precentral gyrus (R)	44	709	7.133	48	8	30
+	Insula (L)	48	612	7.116	-28	20	4
+	Thalamus (L)		301	6.138	-4	-16	14
+			195	5.291	4	-18	-14
+	Insula (R)	47	304	5.274	36	18	0
+	Middle cingulate \& paracingulate gyri (R)		237	5.029	12	-30	32
+Negative	Superior frontal gyrus, dorsolateral (L)	10	1685	-6.782	-2	62	28
+	Superior frontal gyrus, medial orbital (L)	11	1685	-6.451	-2	58	-8
+	Gyrus rectus (L)	11	1685	-5.887	-4	36	-16
+	Precuneus (L)	30	414	-5.752	-8	-54	18
+	Precuneus (L)		414	-5.238	-10	-50	38
+Positive	Calcarine fissure and surrounding cortex (R)	18	25827	3.406	20	-74	4
+	Inferior occipital gyrus (L)	19	25827	4.439	-34	-84	-6

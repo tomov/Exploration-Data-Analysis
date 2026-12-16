@@ -1,0 +1,102 @@
+{
+  "figure": "tabS3",
+  "implementation": "tab_clusters_RU",
+  "description": "Supp Table 3: |RU| clusters (GLM 1)",
+  "created": "2026-12-15T05:24:39",
+  "runtime_s": 1.190599,
+  "data_csv_provenance": "source=auto\nbids_subjects=[1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31]\nrepo_subjects=[]\ncreated=14-Dec-2026 23:14:25\n",
+  "numbers": {
+    "n_clusters": 13,
+    "peak10_extent": 531,
+    "peak10_mni": [
+      -16,
+      -28,
+      38
+    ],
+    "peak10_t": -5.3295025825500488,
+    "peak11_extent": 531,
+    "peak11_mni": [
+      -6,
+      -42,
+      22
+    ],
+    "peak11_t": -4.7380328178405762,
+    "peak12_extent": 792,
+    "peak12_mni": [
+      16,
+      2,
+      62
+    ],
+    "peak12_t": -5.3196907043457031,
+    "peak13_extent": 792,
+    "peak13_mni": [
+      36,
+      -6,
+      64
+    ],
+    "peak13_t": -5.3042716979980469,
+    "peak1_extent": 27234,
+    "peak1_mni": [
+      -30,
+      -92,
+      6
+    ],
+    "peak1_t": -9.0534982681274414,
+    "peak2_extent": 27234,
+    "peak2_mni": [
+      40,
+      -84,
+      -8
+    ],
+    "peak2_t": -8.285797119140625,
+    "peak3_extent": 27234,
+    "peak3_mni": [
+      -46,
+      -52,
+      -30
+    ],
+    "peak3_t": -8.1817560195922852,
+    "peak4_extent": 1113,
+    "peak4_mni": [
+      -40,
+      -16,
+      68
+    ],
+    "peak4_t": -6.5983824729919434,
+    "peak5_extent": 1113,
+    "peak5_mni": [
+      -24,
+      -6,
+      48
+    ],
+    "peak5_t": -4.5485515594482422,
+    "peak6_extent": 1113,
+    "peak6_mni": [
+      -20,
+      -12,
+      76
+    ],
+    "peak6_t": -4.1144809722900391,
+    "peak7_extent": 897,
+    "peak7_mni": [
+      -10,
+      8,
+      46
+    ],
+    "peak7_t": -6.0817155838012695,
+    "peak8_extent": 897,
+    "peak8_mni": [
+      10,
+      12,
+      38
+    ],
+    "peak8_t": -5.3755946159362793,
+    "peak9_extent": 531,
+    "peak9_mni": [
+      4,
+      -22,
+      28
+    ],
+    "peak9_t": -5.5274057388305664
+  }
+}

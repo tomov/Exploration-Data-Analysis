@@ -1,0 +1,10 @@
+external/spm12/
+external/spm12-*/
+figures/*
+!figures/.gitkeep
+!figures/reference/
+build/
+*.asv
+*~
+slurm-*.out
+external/ccnl-fmri/atlases/*.nii
